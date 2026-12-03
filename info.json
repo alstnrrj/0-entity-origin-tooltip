@@ -1,0 +1,9 @@
+{
+  "name": "0-entity-origin-tooltip",
+  "version": "1.2.1",
+  "title": "Source Mod Tooltip Simplification",
+  "author": "alstnrrj12",
+  "factorio_version": "2.1",
+  "dependencies": [],
+  "description": "Shows only the mod that originally created an entity, item, fluid, recipe, tile, technology, etc. in its tooltip."
+}
